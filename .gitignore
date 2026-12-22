@@ -1,0 +1,12 @@
+# 只跟踪技能发布文件，避免误提交个人简历和投递记录。
+/*
+!/.gitignore
+!/README.md
+!/index.html
+!/Auto-Job-Hunt.txt
+!/auto-job-hunt/
+/auto-job-hunt/*
+!/auto-job-hunt/SKILL.md
+!/auto-job-hunt/agents/
+/auto-job-hunt/agents/*
+!/auto-job-hunt/agents/openai.yaml

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auto Job Hunt"
+  short_description: "全局查找旧简历，梳理本人经历并生成标准简历，再按岗定制材料、批量申请和留档"
+  default_prompt: "用 $auto-job-hunt 先全局查找旧简历，盘点职业证据并写成标准简历，再制定渠道方案，按岗准备材料并展示待投清单。"
